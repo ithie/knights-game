@@ -1,0 +1,166 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Village > renders 1`] = `
+<DocumentFragment>
+  .c0 {
+  position: absolute;
+  width: 50px;
+  height: 43.30127018922193px;
+  background-color: transparent;
+  pointer-events: none;
+}
+
+.c1 {
+  position: absolute;
+  top: 13.820508075688775px;
+  left: 8.5px;
+}
+
+.c3 {
+  width: 8px;
+  height: 7px;
+  background-color: #8b4513;
+  border: 1px solid #5d2e0f;
+  position: relative;
+}
+
+.c2 {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 6.777777777777778px solid #a52a2a;
+  position: absolute;
+  top: calc(-1.7777777777777777px + -3px);
+  left: 1px;
+}
+
+.c4 {
+  position: absolute;
+  width: 4.666666666666666px;
+  height: 5.8px;
+  background-color: #5d2e0f;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top-left-radius: 2px;
+  border-top-right-radius: 2px;
+}
+
+.c5 {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: transparent;
+}
+
+.c6 {
+  position: absolute;
+  width: 10px;
+  height: 2px;
+  background-color: #5d2e0f;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.c7 {
+  position: absolute;
+  width: 2px;
+  height: 6px;
+  background-color: #5d2e0f;
+}
+
+.c8 {
+  position: absolute;
+  width: 7px;
+  height: 2px;
+  background-color: #a9a9a9;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+<div
+    class="c0"
+    style="top: 0px; left: 0px;"
+  >
+    <div
+      class="c1"
+    >
+      <div
+        class="c2"
+      />
+      <div
+        class="c3"
+      >
+        <div
+          class="c4"
+        />
+      </div>
+    </div>
+    <div
+      class="c1"
+    >
+      <div
+        class="c2"
+      />
+      <div
+        class="c3"
+      >
+        <div
+          class="c4"
+        />
+      </div>
+    </div>
+    <div
+      class="c1"
+    >
+      <div
+        class="c2"
+      />
+      <div
+        class="c3"
+      >
+        <div
+          class="c4"
+        />
+      </div>
+    </div>
+    <div
+      class="c1"
+    >
+      <div
+        class="c2"
+      />
+      <div
+        class="c3"
+      >
+        <div
+          class="c4"
+        />
+      </div>
+    </div>
+    <div
+      class="c5"
+      style="top: 12.320508075688775px; left: 20px;"
+    >
+      <div
+        class="c6"
+      />
+      <div
+        class="c7"
+        style="left: 0px; top: 2px;"
+      />
+      <div
+        class="c7"
+        style="right: 0px; top: 2px;"
+      />
+      <div
+        class="c8"
+        style="top: 8px;"
+      />
+    </div>
+  </div>
+</DocumentFragment>
+`;

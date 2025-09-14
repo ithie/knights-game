@@ -1,0 +1,93 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Castle > renders 1`] = `
+<DocumentFragment>
+  .c0 {
+  position: absolute;
+  width: 50px;
+  height: 43.30127018922193px;
+  background-color: transparent;
+  pointer-events: none;
+}
+
+.c4 {
+  position: absolute;
+  width: 20px;
+  height: 25px;
+  background-color: #555;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: inset 0 0 0 1px #777,0 2px 0 0 #444;
+}
+
+.c4::after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background-color: #555;
+  top: -2px;
+  left: 2px;
+  box-shadow: 4px 0 0 0 #555,8px 0 0 0 #555,12px 0 0 0 #555,16px 0 0 0 #555;
+}
+
+.c1 {
+  position: absolute;
+  width: 12px;
+  height: 30px;
+  background-color: #555;
+  top: 0px;
+  box-shadow: inset 0 0 0 1px #777,0 2px 0 0 #444;
+}
+
+.c1::before {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background-color: #555;
+  top: -2px;
+  box-shadow: 4px 0 0 0 #555,8px 0 0 0 #555;
+}
+
+.c2 {
+  left: calc(50% - 10px - 12px);
+}
+
+.c3 {
+  right: calc(50% - 10px - 12px);
+}
+
+.c5 {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background-color: #654321;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+}
+
+<div
+    class="c0"
+    style="top: 0px; left: 0px;"
+  >
+    <div
+      class="c1 c2"
+    />
+    <div
+      class="c1 c3"
+    />
+    <div
+      class="c4"
+    >
+      <div
+        class="c5"
+      />
+    </div>
+  </div>
+</DocumentFragment>
+`;

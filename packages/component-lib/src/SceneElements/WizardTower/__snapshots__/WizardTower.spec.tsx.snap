@@ -1,0 +1,65 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`WizardTower > renders 1`] = `
+<DocumentFragment>
+  .c0 {
+  position: absolute;
+  width: 50px;
+  height: 43.30127018922193px;
+  background-color: transparent;
+  pointer-events: none;
+}
+
+.c1 {
+  position: absolute;
+  width: 17.5px;
+  height: 42.5px;
+  background-color: #f0f0f0;
+  top: -10px;
+  left: calc(50% + 0px);
+  transform: translateX(-50%);
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  box-shadow: 0 0 0 1px #d3d3d3;
+}
+
+.c2 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 20px solid #a9a9a9;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.c3 {
+  position: absolute;
+  width: 5px;
+  height: 8px;
+  background-color: #555;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 1px;
+}
+
+<div
+    class="c0"
+    style="top: 0px; left: 0px;"
+  >
+    <div
+      class="c1"
+    >
+      <div
+        class="c2"
+      />
+      <div
+        class="c3"
+      />
+    </div>
+  </div>
+</DocumentFragment>
+`;

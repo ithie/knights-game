@@ -1,0 +1,63 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Cloud > renders 1`] = `
+<DocumentFragment>
+  .c0 {
+  position: absolute;
+  width: 25px;
+  height: 12.990381056766578px;
+  pointer-events: none;
+  opacity: 0.9;
+  animation: fbHtIJ 15s linear infinite;
+  animation-delay: -7.5s;
+}
+
+.c1 {
+  position: absolute;
+  top: 4.5px;
+  left: 0px;
+  width: 7px;
+  height: 7px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  opacity: 1;
+}
+
+.c2 {
+  position: absolute;
+  top: 2px;
+  left: 3.5px;
+  width: 8.5px;
+  height: 8.5px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  opacity: 1;
+}
+
+.c3 {
+  position: absolute;
+  top: 3.5px;
+  left: 4px;
+  width: 5px;
+  height: 5px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  opacity: 1;
+}
+
+<div
+    class="c0"
+    style="top: 0px; left: 0px;"
+  >
+    <div
+      class="c1"
+    />
+    <div
+      class="c2"
+    />
+    <div
+      class="c3"
+    />
+  </div>
+</DocumentFragment>
+`;

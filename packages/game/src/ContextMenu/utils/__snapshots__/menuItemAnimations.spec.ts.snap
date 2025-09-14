@@ -1,0 +1,49 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`menuItemAnimation > should return adapted css 1`] = `
+[
+  "
+  transform: translate(-50%, -50%)
+    translate(
+      ",
+  "26.516504294495533",
+  "px,
+      ",
+  "-26.516504294495526",
+  "px
+    );
+",
+]
+`;
+
+exports[`menuItemAnimation > should return adapted css 2`] = `
+[
+  "
+  transform: translate(-50%, -50%)
+    translate(
+      ",
+  "2.296212748401287e-15",
+  "px,
+      ",
+  "-37.5",
+  "px
+    );
+",
+]
+`;
+
+exports[`menuItemAnimation > should return adapted css 3`] = `
+[
+  "
+  transform: translate(-50%, -50%)
+    translate(
+      ",
+  "26.516504294495533",
+  "px,
+      ",
+  "26.516504294495526",
+  "px
+    );
+",
+]
+`;
